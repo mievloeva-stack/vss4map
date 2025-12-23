@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Лабораторная 4 (2)</title>
+</head>
+<body bgcolor="#B0C4DE">
+  <center>
+    <h1>Панель навигации</h1>
+    
+    <img 
+      src="https://i.postimg.cc/RVr8D4Yc/100.jpg" 
+      usemap="#imagemap" 
+      width="500" 
+      alt="Навигационная карта с тремя кликабельными областями"
+      title="Карта навигации по моим страницам"
+      border="2">
+    
+    <br><br>
+    
+    <map 
+      name="imagemap" 
+      title="Карта навигации по лабораторным работам">
+      <area 
+        shape="rect" 
+        coords="6,6,163,94" 
+        href="https://mievloeva-stack.github.io/vss22/"
+        alt="Перейти к лабораторной работе 2"
+        title="Лабораторная работа 2 - Моя биография"
+        target="_blank"
+        tabindex="1"
+        accesskey="1"
+        onfocus="console.log('Фокус на прямоугольной области')"
+        onblur="console.log('Фокус убран с прямоугольной области')"
+        hreflang="ru"
+        media="screen and (min-width: 500px)"
+        rel="next"
+        type="text/html">
+      
+      <area 
+        shape="circle" 
+        coords="250,50,44" 
+        href="z/laba33.html"
+        alt="https://mievloeva-stack.github.io/vss31/"
+        title="Лабораторная работа 3 - Мои предметы"
+        target="_self"
+        tabindex="2"
+        accesskey="2"
+        onfocus="console.log('Фокус на круглой области')"
+        onblur="console.log('Фокус убран с круглой области')"
+        hreflang="ru"
+        media="screen"
+        rel="alternate"
+        type="text/html">
+      
+      <area 
+        shape="poly" 
+        coords="375,6,475,6,475,88,375,88" 
+        href="https://mievloeva-stack.github.io/vss4img/"
+        alt="Перейти к лабораторной работе 4(1)"
+        title="Лабораторная работа 4(1) - Фотографии"
+        target="_parent"
+        tabindex="3"
+        accesskey="3"
+        onfocus="console.log('Фокус на полигональной области')"
+        onblur="console.log('Фокус убран с полигональной области')"
+        hreflang="ru"
+        media="all"
+        rel="nofollow"
+        type="text/html">
+    </map>
+  </center>
+</body>
+</html>
